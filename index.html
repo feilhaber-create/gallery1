@@ -2,23 +2,63 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Isolierte RoboGallery</title>
-    <link rel="stylesheet" href="https://ORIGINAL-SEITE.de/wp-content/plugins/robo-gallery/css/frontend.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4K RoboGallery Isolated</title>
+    
+    <link rel="stylesheet" href="https://lademann-realschule.de/wp-content/plugins/robo-gallery/css/frontend.css">
     
     <style>
-        body { margin: 0; background: #000; } /* Clean für 4K */
+        /* Optimierung für den 4K Screen */
+        body, html { 
+            margin: 0; 
+            padding: 0; 
+            background-color: #000; 
+            overflow: hidden; 
+            width: 100%; 
+            height: 100%; 
+        }
+        #page, .site-content, .content-area, .entry-content {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .RoboGalleryV5 {
+            width: 100% !important;
+            height: 100vh !important;
+        }
     </style>
 </head>
 <body>
 
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://ORIGINAL-SEITE.de/wp-content/plugins/robo-gallery/js/robo-gallery.js"></script>
+<div class="site grid-container container hfeed" id="page">
+    <div class="site-content" id="content">
+        <div class="content-area" id="primary">
+            <main class="site-main" id="main">
+                <article class="page">
+                    <div class="inside-article">
+                        <div class="entry-content">
+                            <div robogallery_id="1681" class="RoboGalleryV5 RoboGallery_ID1681" style="width:100%;max-width:100%;"></div>
+                            
+                            <script> 
+                                // Die Konfiguration, damit die Galerie weiß, woher sie die Bilder holen soll
+                                var robogallery_config_id_1681 = {
+                                    "restUrl": "https://lademann-realschule.de/wp-json/",
+                                    "wp_rest": "7863583b10",
+                                    "errorImageUrl": "https://lademann-realschule.de/wp-content/plugins/robo-gallery/images/",
+                                    "debug": false
+                                };
+                            </script>
+                        </div>
+                    </div>
+                </article>
+            </main>
+        </div>
+    </div>
+</div>
 
-    <script>
-        /* 4. Der Aktivierungs-Code */
-        /* RoboGallery braucht oft einen kleinen Script-Befehl am Ende, 
-           um die Bilder anzuordnen. Suche im Quelltext der Originalseite 
-           nach "jQuery(document).ready" und "roboGallery". */
-    </script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://lademann-realschule.de/wp-content/plugins/robo-gallery/js/robo_gallery_frontend.js"></script>
+
 </body>
 </html>
